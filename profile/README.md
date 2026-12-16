@@ -1,17 +1,20 @@
 # MikeWhob Labs
 
-**Independent software. Practical tools. Reproducible research.**
+**Independent software development and research.**
 
-MikeWhob Labs LLC builds software for developers, researchers, and everyday life. We focus on dependable tools, thoughtful engineering, and making complex systems easier to understand and operate.
+MikeWhob Labs LLC builds developer infrastructure, intelligent applications, experimental technologies, and interactive entertainment. We bring thoughtful engineering, practical problem-solving, and a commitment to dependable software across our portfolio.
 
 ## What we build
 
-- **Developer tooling** — automation, agent orchestration, and developer workflows.
-- **Research software** — evidence-driven experiments, deterministic simulation, and reproducibility.
-- **Applications** — practical products that solve real problems.
+- **Developer tools & infrastructure** — developer workflows, automation, agent orchestration, libraries, and tools that make complex systems easier to build and operate.
+- **Research & experimental engineering** — computational research, reproducible experiments, simulation, and exploration of emerging technologies.
+- **Consumer & business applications** — useful, thoughtfully designed software that solves everyday and professional problems.
+- **Games & interactive entertainment** — distinctive game experiences, simulation, and interactive systems.
 
 ## Open source
 
-Our open-source projects prioritize clear documentation, verifiable behavior, and constructive collaboration. Contributions, reproducible bug reports, and thoughtful technical discussions are welcome. Each repository documents its own license and contribution process.
+This organization is home to the open-source side of MikeWhob Labs. Our broader portfolio also includes independently developed commercial products and private research.
+
+Our public projects prioritize clear documentation, verifiable behavior, and constructive collaboration. Contributions, reproducible bug reports, and thoughtful technical discussions are welcome. Each repository documents its own license and contribution process.
 
 [Website](https://mikewhob.com) · [Repositories](https://github.com/orgs/MikeWhobLabs/repositories)
