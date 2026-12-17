@@ -11,6 +11,12 @@ MikeWhob Labs LLC builds developer infrastructure, intelligent applications, exp
 - **Consumer & business applications** — useful, thoughtfully designed software that solves everyday and professional problems.
 - **Games & interactive entertainment** — distinctive game experiences, simulation, and interactive systems.
 
+## Featured projects
+
+### Research & experimental engineering
+
+- **[Project Nullwake](https://github.com/MikeWhobLabs/project-nullwake)** — An open-source computational research framework for evaluating competing hypotheses through deterministic simulation, evidence provenance, and reproducible experiments. Its first public research case investigates the Voynich Manuscript. [v0.1.0 release](https://github.com/MikeWhobLabs/project-nullwake/releases/tag/v0.1.0) · Apache-2.0.
+
 ## Open source
 
 This organization is home to the open-source side of MikeWhob Labs. Our broader portfolio also includes independently developed commercial products and private research.
